@@ -74,7 +74,7 @@ My interests focus on **robotic motion planning and control**, **autonomous mobi
 - Modeled MOSFET switching behaviour and component parasitic parameters, built a discrete time numerical model based on fourth-order Runge-Kutta method, and compared its output voltage and inductor current against a MATLAB/Simulink reference model with PID control.
 - Used adaptive PSO algorithm for parameter estimation under normal and degraded conditions.
 
-[Project details →](/portfolio/digital-twin-buck-converter/)
+[Project details →](/portfolio/digital-twin-buck-converter/) · [GitHub →](https://github.com/niruiyang1106-droid/digital-twin-buck-converter) · [Live Demo →](https://niruiyang1106-droid.github.io/digital-twin-buck-converter/)
 
 ---
 

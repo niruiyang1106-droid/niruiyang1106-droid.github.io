@@ -18,12 +18,12 @@ Developed a digital-twin model of a buck DC-DC converter using the **fourth-orde
 
 ## Tools & Technologies
 
-MATLAB/Simulink, Fourth-Order Runge-Kutta (RK4), Adaptive Particle Swarm Optimization (PSO), PID Control, Power Electronics Modeling
+MATLAB/Simulink, Python (NumPy, Matplotlib), Fourth-Order Runge-Kutta (RK4), Adaptive Particle Swarm Optimization (PSO), Incremental PI Control, Interactive Web Simulator
 
 ## Media & Links
 
-<!-- Add GitHub repository link, demo GIF/video, or screenshots here -->
-<!-- Example:
-- **Code:** [GitHub Repository](https://github.com/niruiyang1106-droid/<repo-name>)
-- **Plots:** ![Digital Twin Estimation Results](/images/digital-twin-results.png)
--->
+- **Code:** [GitHub Repository](https://github.com/niruiyang1106-droid/digital-twin-buck-converter)
+- **Interactive Demo:** [Live Digital Twin Simulator](https://niruiyang1106-droid.github.io/digital-twin-buck-converter/)
+- **Simulation Results:**
+
+![Digital Twin Estimation Results](/images/digital-twin-results.png)
