@@ -29,7 +29,16 @@ Python, CoppeliaSim (V-REP), ZeroMQ Remote API, Kinematics, A\* Path Planning, C
   Your browser does not support the video tag. You can <a href="/files/videos/hexapod-cbf-demo.mp4">download the video (MP4)</a> instead.
 </video>
 
-<!-- Add GitHub repository link here when ready -->
-<!-- Example:
-- **Code:** [GitHub Repository](https://github.com/niruiyang1106-droid/<repo-name>)
--->
+## Code & Simulation Results
+
+- **Code:** [GitHub Repository](https://github.com/niruiyang1106-droid/hexapod-cbf-navigation)
+
+| Experiment | Trials | Success Rate | Key Metrics |
+| :--- | :---: | :---: | :--- |
+| Flat-terrain locomotion | 50 | **100%** (50/50) | Mean time `12.09 s`, max `|roll|` `1.37°`, `|pitch|` `1.41°` |
+| `15°` inclined-terrain locomotion | 20 | **100%** (20/20) | Mean time `19.40 ± 2.46 s`, roll RMS `2.50°`, pitch RMS `2.11°` |
+| Obstacle avoidance (12 sensors) | 50 | **90%** (45/50) | Mean time `41.22 s`, CBF activation `42.0%`, mean min dist `0.261 m` |
+
+![Hexapod Navigation Architecture and Kinematics](/images/hexapod-cbf-architecture.png)
+
+![Obstacle Avoidance Trajectories over 50 Trials](/images/hexapod-cbf-obstacle-results.png)

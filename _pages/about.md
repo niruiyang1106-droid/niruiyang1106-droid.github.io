@@ -39,7 +39,7 @@ My interests focus on **robotic motion planning and control**, **autonomous mobi
   Your browser does not support the video tag. You can <a href="/files/videos/hexapod-cbf-demo.mp4">download the video (MP4)</a> instead.
 </video>
 
-[Project details →](/portfolio/hexapod-cbf-obstacle-avoidance/)
+[Project details →](/portfolio/hexapod-cbf-obstacle-avoidance/) · [GitHub →](https://github.com/niruiyang1106-droid/hexapod-cbf-navigation)
 
 ### [Autonomous Mobile Manipulation System Based on Leo Rover](/portfolio/leo-rover-mobile-manipulation/)
 *Oct 2025 – Apr 2026*
