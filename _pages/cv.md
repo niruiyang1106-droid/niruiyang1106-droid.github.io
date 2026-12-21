@@ -11,15 +11,8 @@ redirect_from:
 
 Education
 ======
-* **The University of Manchester** — MSc in Robotics *(Sep 2025 – Dec 2026)*
+* **The University of Manchester** — MSc in Robotics (Merit) *(Sep 2025 – Dec 2026)*
 * **Xi'an Jiaotong-Liverpool University** — BEng in Electronic Science and Technology, First Class Honors *(Sep 2021 – Jul 2025)*
-
-Research & Internship Experience
-======
-* **Engineering Assistant**, Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences *(Jun 2026 – Sep 2026)*
-  * Formulated rigid body dynamics equations for an exoskeleton using the Euler-Lagrange equation and developed a layered dynamics model comprising human skeleton and exoskeleton subsystems.
-  * Built a MATLAB-OpenSim simulation workflow and generated 30 individualized OpenSim human models from anthropometric data and body-segment parameters; evaluated the models through kinematic simulation and inverse dynamics analysis in OpenSim.
-  * Converted individualized OpenSim models to MuJoCo (MJCF) and checked segment masses, inertias, joint coordinate frames and motion consistency.
 
 Projects
 ======
@@ -42,6 +35,13 @@ Projects
   * **Outcome:** Developed a digital-twin model of a buck DC-DC converter using fourth-order Runge-Kutta method and particle swarm optimization (PSO) for capacitor and inductor degradation estimation, with parameter estimation error below 0.1% in MATLAB/Simulink simulations.
   * Modeled MOSFET switching behaviour and component parasitic parameters, built a discrete time numerical model based on fourth-order Runge-Kutta method, and compared its output voltage and inductor current against a MATLAB/Simulink reference model with PID control.
   * Used adaptive PSO algorithm for parameter estimation under normal and degraded conditions.
+
+Internship
+======
+* **Engineering Assistant**, Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences *(Jun 2026 – Sep 2026)*
+  * Formulated rigid body dynamics equations for an exoskeleton using the Euler-Lagrange equation and developed a layered dynamics model comprising human skeleton and exoskeleton subsystems.
+  * Built a MATLAB-OpenSim simulation workflow and generated 30 individualized OpenSim human models from anthropometric data and body-segment parameters; evaluated the models through kinematic simulation and inverse dynamics analysis in OpenSim.
+  * Converted individualized OpenSim models to MuJoCo (MJCF) and checked segment masses, inertias, joint coordinate frames and motion consistency.
 
 Awards & Technical Skills
 ======

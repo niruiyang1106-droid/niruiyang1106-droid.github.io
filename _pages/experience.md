@@ -21,7 +21,7 @@ author_profile: true
 ## Education
 
 ### The University of Manchester
-*MSc in Robotics | Sep 2025 – Dec 2026*
+*MSc in Robotics (Merit) | Sep 2025 – Dec 2026*
 
 ### Xi'an Jiaotong-Liverpool University
 *BEng in Electronic Science and Technology | Sep 2021 – Jul 2025*  

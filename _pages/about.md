@@ -9,30 +9,17 @@ redirect_from:
 
 I am **Ruiyang Ni**, an MSc student in Robotics at **The University of Manchester**. I earned my BEng in Electronic Science and Technology with First Class Honors from **Xi'an Jiaotong-Liverpool University (XJTLU)**.
 
-My interests focus on **robotic motion planning and control**, **autonomous mobile manipulation**, **biomechanical modeling and exoskeleton simulation**, and **digital twins for monitoring dynamical systems**.
+My interests focus on **robotic motion planning and control**, **autonomous mobile manipulation**, and **power electronics**.
 
 ---
 
 ## Education
 
-**The University of Manchester** — MSc in Robotics  
+**The University of Manchester** — MSc in Robotics (Merit)  
 *Sep 2025 – Dec 2026*
 
 **Xi'an Jiaotong-Liverpool University** — BEng in Electronic Science and Technology (First Class Honors)  
 *Sep 2021 – Jul 2025*
-
----
-
-## Research & Internship Experience
-
-**Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences**  
-*Engineering Assistant | Jun 2026 – Sep 2026*
-
-- Formulated rigid body dynamics equations for an exoskeleton using the Euler-Lagrange equation and developed a layered dynamics model comprising human skeleton and exoskeleton subsystems.
-- Built a MATLAB-OpenSim simulation workflow and generated 30 individualized OpenSim human models from anthropometric data and body-segment parameters; evaluated the models through kinematic simulation and inverse dynamics analysis in OpenSim.
-- Converted individualized OpenSim models to MuJoCo (MJCF) and checked segment masses, inertias, joint coordinate frames and motion consistency.
-
-[View Experience page →](/experience/)
 
 ---
 
@@ -88,6 +75,19 @@ My interests focus on **robotic motion planning and control**, **autonomous mobi
 - Used adaptive PSO algorithm for parameter estimation under normal and degraded conditions.
 
 [Project details →](/portfolio/digital-twin-buck-converter/)
+
+---
+
+## Internship
+
+**Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences**  
+*Engineering Assistant | Jun 2026 – Sep 2026*
+
+- Formulated rigid body dynamics equations for an exoskeleton using the Euler-Lagrange equation and developed a layered dynamics model comprising human skeleton and exoskeleton subsystems.
+- Built a MATLAB-OpenSim simulation workflow and generated 30 individualized OpenSim human models from anthropometric data and body-segment parameters; evaluated the models through kinematic simulation and inverse dynamics analysis in OpenSim.
+- Converted individualized OpenSim models to MuJoCo (MJCF) and checked segment masses, inertias, joint coordinate frames and motion consistency.
+
+[View Experience page →](/experience/)
 
 ---
 
